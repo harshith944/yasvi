@@ -234,7 +234,7 @@ export function ConsultationSection({ prefill }: ConsultationSectionProps) {
                   href={directWhatsAppUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#15803D] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#166534]"
+                  className="inline-flex max-w-full items-center justify-center gap-2 rounded-full bg-[#15803D] px-5 py-2.5 text-center text-sm font-medium text-white transition-colors hover:bg-[#166534] sm:whitespace-nowrap"
                 >
                   <MessageCircle className="h-4 w-4" aria-hidden="true" />
                   <span>Chat on WhatsApp ({CONTACT_INFO.phoneDisplay})</span>
@@ -345,15 +345,15 @@ export function ConsultationSection({ prefill }: ConsultationSectionProps) {
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#15803D] px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#166534]"
+                  className="inline-flex max-w-full items-center justify-center gap-2 rounded-full bg-[#15803D] px-6 py-2.5 text-center text-sm font-medium text-white transition-colors hover:bg-[#166534] sm:whitespace-nowrap"
                 >
-                  <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                  <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span>Open Consultation in WhatsApp</span>
                 </a>
                 <button
                   type="button"
                   onClick={() => setLatestConfirmation(null)}
-                  className="whitespace-nowrap rounded-full bg-[#202A36] px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#1a2229]"
+                  className="max-w-full rounded-full bg-[#202A36] px-6 py-2.5 text-center text-sm font-medium text-white transition-colors hover:bg-[#1a2229] sm:whitespace-nowrap"
                 >
                   Book Another Consultation
                 </button>
@@ -516,7 +516,7 @@ export function ConsultationSection({ prefill }: ConsultationSectionProps) {
                 </p>
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#15803D] px-7 py-3 text-sm font-medium text-white transition-colors hover:bg-[#166534] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#15803D]"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#15803D] px-7 py-3 text-center text-sm font-medium text-white transition-colors hover:bg-[#166534] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#15803D] sm:w-auto sm:whitespace-nowrap"
                 >
                   <MessageCircle className="h-4 w-4" aria-hidden="true" />
                   <span>Send Consultation on WhatsApp</span>

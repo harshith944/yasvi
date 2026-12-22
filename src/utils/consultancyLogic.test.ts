@@ -26,7 +26,7 @@ test('poster datasets include all 7 destinations with campus images, 6 services,
   assert.equal(CORE_SERVICES.length, 6);
   assert.equal(CONSULTANCY_HIGHLIGHTS.length, 7);
   assert.equal(CONTACT_INFO.phoneDisplay, '+91 99898 84094');
-  assert.equal(CONTACT_INFO.websiteDisplay, 'yasvioverseas.in');
+  assert.equal(CONTACT_INFO.websiteDisplay, 'yasvioverseas.com');
 });
 
 test('filterDestinations filters accurately across all 7 countries including New Zealand and Ireland', () => {

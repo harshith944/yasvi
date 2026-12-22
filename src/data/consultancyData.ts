@@ -91,9 +91,9 @@ export const CONTACT_INFO = {
   phoneDisplay: '+91 99898 84094',
   phoneHref: 'tel:+919989884094',
   whatsappDigits: '919989884094',
-  websiteDisplay: 'yasvioverseas.in',
-  websiteHref: 'https://yasvioverseas.in',
-  emailDisplay: 'info@yasvioverseas.in',
+  websiteDisplay: 'yasvioverseas.com',
+  websiteHref: 'https://yasvioverseas.com',
+  emailDisplay: 'info@yasvioverseas.com',
   addressLine1: 'Kamala Nagar Road Number 12, MS Complex, 4th Floor, 402',
   addressLine2: 'Vanasthalipuram, Hyderabad',
   fullAddress:
@@ -603,6 +603,6 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-6',
     question: 'Where is the Yasvi Overseas Consultancy office located?',
     answer:
-      'Visit us at Kamala Nagar Road Number 12, MS Complex, 4th Floor, 402, Vanasthalipuram, Hyderabad. You can also reach us directly on call or WhatsApp at +91 99898 84094 or via yasvioverseas.in.',
+      'Visit us at Kamala Nagar Road Number 12, MS Complex, 4th Floor, 402, Vanasthalipuram, Hyderabad. You can also reach us directly on call or WhatsApp at +91 99898 84094 or via yasvioverseas.com.',
   },
 ];

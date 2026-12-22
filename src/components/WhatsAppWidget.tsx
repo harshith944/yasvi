@@ -136,14 +136,14 @@ export function WhatsAppWidget() {
         aria-expanded={open}
         aria-controls="whatsapp-chat-panel"
         aria-label={open ? 'Close WhatsApp chat widget' : 'Chat with Yasvi Overseas on WhatsApp'}
-        className="inline-flex h-12 items-center gap-2 rounded-full bg-[#15803D] px-4 text-sm font-medium text-white shadow-lg transition-colors hover:bg-[#166534] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#15803D]"
+        className="inline-flex h-12 w-12 items-center justify-center gap-2 rounded-full bg-[#15803D] text-sm font-medium text-white shadow-lg transition-colors hover:bg-[#166534] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#15803D] sm:w-auto sm:px-4"
       >
         {open ? (
           <X className="h-5 w-5 shrink-0" aria-hidden="true" />
         ) : (
           <MessageCircle className="h-5 w-5 shrink-0" aria-hidden="true" />
         )}
-        <span className="whitespace-nowrap">WhatsApp Us</span>
+        <span className="hidden whitespace-nowrap sm:inline">WhatsApp Us</span>
       </button>
     </div>
   );

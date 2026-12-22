@@ -41,7 +41,7 @@ export function ServicesShowcaseSection({ onSelectService }: ServicesShowcaseSec
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex shrink-0 items-center gap-2 self-start whitespace-nowrap rounded-full bg-[#15803D] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#166534] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#15803D] lg:self-auto"
+            className="inline-flex max-w-full shrink-0 items-center justify-center gap-2 self-start rounded-full bg-[#15803D] px-5 py-2.5 text-center text-sm font-medium text-white transition-colors hover:bg-[#166534] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#15803D] sm:whitespace-nowrap lg:self-auto"
           >
             <MessageCircle className="h-4 w-4" aria-hidden="true" />
             <span>WhatsApp {CONTACT_INFO.phoneDisplay}</span>
@@ -89,7 +89,7 @@ export function ServicesShowcaseSection({ onSelectService }: ServicesShowcaseSec
               <p className="text-xs font-semibold tracking-wide text-gray-500 uppercase">
                 Why Students & Parents Choose Yasvi Overseas
               </p>
-              <h3 className="mt-2 text-2xl font-semibold tracking-tight text-[#202A36] md:text-3xl">
+              <h3 className="mt-2 text-2xl font-semibold tracking-tight text-[#202A36] underline decoration-[#F59E0B] decoration-2 underline-offset-[6px] md:text-3xl">
                 {CONTACT_INFO.promiseHeadline}
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-gray-600">
@@ -117,7 +117,7 @@ export function ServicesShowcaseSection({ onSelectService }: ServicesShowcaseSec
               <button
                 type="button"
                 onClick={() => onSelectService('Free Study Abroad Consultation')}
-                className="whitespace-nowrap rounded-full bg-[#202A36] px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#1a2229]"
+                className="max-w-full rounded-full bg-[#202A36] px-6 py-2.5 text-center text-sm font-medium text-white transition-colors hover:bg-[#1a2229] sm:whitespace-nowrap"
               >
                 Contact Us Today for Free Consultation
               </button>
